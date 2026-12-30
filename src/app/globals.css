@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-orbitron), "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-rajdhani), "Rajdhani", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #080114;
+  overscroll-behavior: none;
+}
